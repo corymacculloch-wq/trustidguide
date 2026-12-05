@@ -1,0 +1,85 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { getCollection } from 'astro:content';
+
+const docs = await getCollection('docs');
+const glossaryCount = docs.filter((d) => d.id.startsWith('glossary/terms/')).length;
+const learnCount = docs.filter((d) => d.id.startsWith('learn/')).length;
+---
+<BaseLayout title="Digital Trust. Identity. Explained.">
+  <section class="hero">
+    <h1>Digital Trust. Identity. Explained.</h1>
+    <p class="lead">
+      Authoritative, citation-grade guidance on how digital trust, electronic signatures, eIDAS 2.0, and the EUDI Wallet work at the intersection of law, technology, and regulation.
+    </p>
+    <div class="cta-row">
+      <a class="btn-primary" href="/learn/start-here/">Start Here</a>
+      <a class="btn-secondary" href="/glossary/">Explore Glossary ({glossaryCount} terms)</a>
+    </div>
+  </section>
+
+  <section class="grid">
+    <a class="card" href="/learn/big-picture-introduction/">
+      <h3>Big-Picture Introduction</h3>
+      <p>Understand the core actors (Holder, Issuer, Verifier, Relying Party, QTSP) and what flows between them.</p>
+    </a>
+    <a class="card" href="/laws/">
+      <h3>Legal Frameworks</h3>
+      <p>eIDAS 2.0, Regulation (EU) 2024/1183, Implementing Acts, and primary statutory sources.</p>
+    </a>
+    <a class="card" href="/learn/reference-standards/">
+      <h3>Reference Standards</h3>
+      <p>ETSI EN 319 series, ISO/IEC 18013-5, W3C Verifiable Credentials, and OpenID4VP mapped to legal rules.</p>
+    </a>
+    <a class="card" href="/learn/">
+      <h3>Learn Hub ({learnCount} guides)</h3>
+      <p>Explainers, deep dives, QES lifecycles, and EUDI Wallet readiness analysis.</p>
+    </a>
+  </section>
+</BaseLayout>
+
+<style>
+  .hero {
+    padding: 2rem 0 2.5rem;
+    border-bottom: 1px solid var(--border);
+  }
+  .hero h1 { font-size: 2.25rem; margin-bottom: 0.75rem; }
+  .lead { font-size: 1.15rem; color: var(--secondary); max-width: 680px; }
+  .cta-row { display: flex; gap: 1rem; margin-top: 1.5rem; flex-wrap: wrap; }
+  .btn-primary {
+    background: var(--ink);
+    color: var(--bg);
+    padding: 0.65rem 1.25rem;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+  }
+  .btn-primary:hover { background: var(--secondary); color: #fff; }
+  .btn-secondary {
+    border: 1px solid var(--border);
+    background: var(--bg-soft);
+    color: var(--ink);
+    padding: 0.65rem 1.25rem;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.25rem;
+    margin-top: 2rem;
+  }
+  .card {
+    display: block;
+    padding: 1.25rem;
+    background: var(--bg-soft);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    text-decoration: none;
+    color: var(--ink);
+  }
+  .card:hover { border-color: var(--accent); }
+  .card h3 { margin-top: 0; margin-bottom: 0.5rem; }
+  .card p { margin: 0; font-size: 0.95rem; opacity: 0.9; }
+</style>

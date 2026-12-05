@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 110" width="560" height="110" fill="none">
+  <!-- Open book outer cover -->
+  <path d="M12 24 H20 M100 24 H108 M12 24 V82 H52 C56 85 64 85 68 82 H108 V24" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Open book pages -->
+  <path d="M20 14 C36 14 52 20 60 28 C68 20 84 14 100 14 V74 C84 74 68 78 60 84 C52 78 36 74 20 74 Z" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Shield with checkmark -->
+  <path d="M36 37 L46 41 V50 C46 57 41 62 36 64 C31 62 26 57 26 50 V41 Z" stroke="#FFFFFF" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M32 50 L35 53 L41 46" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- ID text -->
+  <text x="53" y="61" font-family="Inter, system-ui, -apple-system, sans-serif" font-weight="800" font-size="26" fill="#FFFFFF">ID</text>
+  <!-- Wireless / trust arcs -->
+  <path d="M77 37 C81 37 84 40 84 44" stroke="#6FBCC2" stroke-width="3" stroke-linecap="round"/>
+  <path d="M77 31 C85 31 90 36 90 44" stroke="#6FBCC2" stroke-width="3" stroke-linecap="round"/>
+  <!-- Curved bidirectional arrow -->
+  <path d="M34 94 C48 103 72 103 86 94" stroke="#6FBCC2" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M31 92 L39 91 L34 99 Z" fill="#6FBCC2"/>
+  <path d="M89 92 L81 91 L86 99 Z" fill="#6FBCC2"/>
+  <!-- Wordmark -->
+  <text x="132" y="68" font-family="Inter, system-ui, -apple-system, sans-serif" font-weight="700" font-size="44" letter-spacing="-0.5">
+    <tspan fill="#FFFFFF">trustid</tspan><tspan fill="#6FBCC2">guide.com</tspan>
+  </text>
+</svg>
