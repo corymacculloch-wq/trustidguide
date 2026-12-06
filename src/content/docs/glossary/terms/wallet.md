@@ -1,5 +1,6 @@
 ---
 title: "Wallet"
+description: "Wallet is a trusted application or device that allows a person to securely store, manage, and present digital credentials and identifiers, and to authenticate themselves in electronic identity transactions."
 section: "Glossary"
 draft: false
 ---

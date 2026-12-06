@@ -1,5 +1,6 @@
 ---
 title: "Electronic Signature"
+description: "Electronic Signature is data in electronic form which is attached to or logically associated with other data in electronic form and which is used by a natural person to sign, providing a digital method for legally confirming approval or acceptance of the signed content under eIDAS 2.0."
 section: "Glossary"
 draft: true
 ---
@@ -10,7 +11,7 @@ Short Definition: Electronic Signature is data in electronic form which is attac
 Audience Level: Intermediate
 Category: What Flows:  Credentials Evidence and Trust Services
 Tags: eIDAS 2.0
-Primary Source(s): eiDAS 2.0 (../../Learn/Legal%20Sources/Primary%20Sources/eiDAS%202%200%202c395908fd76804fb5dfcc21e746991c.md)
+Primary Source(s): [eiDAS 2.0](/learn/legal-sources/primary-sources/eidas-2-0/)
 Status: Draft
 Jurisdiction: Global
 Last Reviewed: December 11, 2025

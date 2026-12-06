@@ -7,7 +7,7 @@ draft: false
 # Commission Implementing Act 2025/1568
 
 Document Type: Implementing Act
-Glossary Terms: Cooperation Group (../../../Glossary/Terms/Cooperation%20Group%202e095908fd76800d8d47f44fa7c1eb24.md)
+Glossary Terms: [Cooperation Group](/glossary/terms/cooperation-group/)
 Pursuant to eIDAS Article #: 12(6), 46e(7)
 eiDAS Measures: Procedural Arrangments
 

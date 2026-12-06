@@ -1,5 +1,6 @@
 ---
 title: "Verifiable Presentation"
+description: "A tamper-evident presentation of information encoded in such a way that authorship of the data can be trusted after a process of cryptographic verification. Certain types of verifiable presentations might contain data that is synthesized from, but does not contain, the original verifiable credentials (for example, zero-knowledge proofs)."
 section: "Glossary"
 draft: true
 ---
@@ -10,7 +11,7 @@ Short Definition: A tamper-evident presentation of information encoded in such a
 Audience Level: Intermediate → Expert
 Category: What Flows:  Credentials Evidence and Trust Services
 Tags: Authentication, Credential, Cryptography, Foundational Concepts, Verifiable Credential, Verification, Verifier
-Primary Source(s): W3C Verifiable Credentials Data Model v2.0 (../../Learn/Legal%20Sources/Primary%20Sources/W3C%20Verifiable%20Credentials%20Data%20Model%20v2%200%20f83fb764646945779e6631083c3cf854.md)
+Primary Source(s): [W3C Verifiable Credentials Data Model v2.0](/learn/legal-sources/primary-sources/w3c-verifiable-credentials-data-model-v2-0/)
 Status: Draft
 Jurisdiction: Global
 Last Reviewed: January 26, 2026

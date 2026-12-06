@@ -1,12 +1,13 @@
 ---
 title: "Issuer"
+description: "Issuer is the organization or authority that creates, signs, and provides digital Credentials containing verified Claims or Attributes about a subject."
 section: "Glossary"
 draft: true
 ---
 
 # Issuer
 
-Short Definition: Issuer is the organization or authority that creates, signs, and provides digital Credential (Credential%202bf95908fd7680f4916ddf0e9e41d8a3.md)s containing verified Claim (Claim%202bf95908fd768091abf5d8e3ae53dce7.md)s or Attribute (Attribute%202bf95908fd7680b1b61de10ed3c87a48.md)s about a subject.
+Short Definition: Issuer is the organization or authority that creates, signs, and provides digital [Credential](/glossary/terms/credential/)s containing verified [Claim](/glossary/terms/claim/)s or [Attribute](/glossary/terms/attribute/)s about a subject.
 Audience Level: Beginner → Intermediate
 Category: Actors
 Tags: Attributes, Claims, Credential, Identity, PID Issuer, Trust Services, Verifier, Wallet, eIDAS 2.0

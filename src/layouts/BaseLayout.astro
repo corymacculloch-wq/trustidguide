@@ -185,6 +185,26 @@ const { title, description = "Authoritative guidance for digital trust, eIDAS 2.
     overflow-x: auto;
   }
 
+  .section-index { margin: 1.5rem 0; }
+  .section-index ul { list-style: none; padding: 0; margin: 0; }
+  .section-index li {
+    padding: 0.55rem 0;
+    border-bottom: 1px solid var(--border);
+    scroll-margin-top: 5rem;
+  }
+  .section-index li > a { font-weight: 600; }
+  .section-index-desc { color: var(--secondary); font-size: 0.95rem; }
+  .az-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+    padding: 0.6rem 0.75rem;
+    background: var(--bg-soft);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+  }
+  .az-bar a { min-width: 1.6rem; text-align: center; text-decoration: none; font-weight: 600; }
+
   .site-footer {
     background: var(--footer-bg);
     color: var(--footer-ink);

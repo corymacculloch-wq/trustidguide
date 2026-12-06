@@ -1,5 +1,6 @@
 ---
 title: "Signature Validation Data"
+description: "Signature Validation Data is, in the context of eIDAS 2.0, the unique set of electronic information—typically a public key and related parameters—that a recipient uses, often via an electronic signature certificate, to verify that an electronic signature is authentic and has not been altered since it was created."
 section: "Glossary"
 draft: true
 ---
@@ -10,7 +11,7 @@ Short Definition: Signature Validation Data is, in the context of eIDAS 2.0, the
 Audience Level: Intermediate
 Category: What Flows:  Credentials Evidence and Trust Services
 Tags: Authentication, Cryptography, Signature, eIDAS 2.0
-Primary Source(s): eiDAS 2.0 (../../Learn/Legal%20Sources/Primary%20Sources/eiDAS%202%200%202c395908fd76804fb5dfcc21e746991c.md)
+Primary Source(s): [eiDAS 2.0](/learn/legal-sources/primary-sources/eidas-2-0/)
 Status: Draft
 Jurisdiction: EU
 Last Reviewed: December 21, 2025
@@ -27,7 +28,7 @@ In the context of [eiDAS 2.0](/learn/legal-sources/primary-sources/eidas-2-0/), 
 
 - [Electronic Signature Creation Data (ESCD)](/glossary/terms/electronic-signature-creation-data-escd/) - The private data used to create a signature - the counterpart to [Signature Validation Data](/glossary/terms/signature-validation-data/).
 - [Electronic Signature Certificate](/glossary/terms/electronic-signature-certificate/) - Binds [Signature Validation Data](/glossary/terms/signature-validation-data/) to a specific natural person.
-- [**Qualified Certificate for Electronic Signature (QCES)**](Qualified%20Certificate%20for%20Electronic%20Signature%20(QC%202cf95908fd768036af48c8b587ca856b.md) - Binds [Signature Validation Data](/glossary/terms/signature-validation-data/) to a natural person whose identity has been verified under [eiDAS 2.0](/learn/legal-sources/primary-sources/eidas-2-0/).
+- [**Qualified Certificate for Electronic Signature (QCES)**](/glossary/terms/qualified-certificate-for-electronic-signature-qc/) - Binds [Signature Validation Data](/glossary/terms/signature-validation-data/) to a natural person whose identity has been verified under [eiDAS 2.0](/learn/legal-sources/primary-sources/eidas-2-0/).
 - **Public Key** - The core cryptographic element of [Signature Validation Data](/glossary/terms/signature-validation-data/) used to verify signatures.
 
 ### 🔍 Difference in one sentence
@@ -189,7 +190,7 @@ In a cross-border procurement scenario, a company in Estonia signs a contract wi
 
 - [Electronic Signature Creation Data (ESCD)](/glossary/terms/electronic-signature-creation-data-escd/)
 - [Electronic Signature Certificate](/glossary/terms/electronic-signature-certificate/)
-- [**Qualified Certificate for Electronic Signature (QCES)**](Qualified%20Certificate%20for%20Electronic%20Signature%20(QC%202cf95908fd768036af48c8b587ca856b.md)
+- [**Qualified Certificate for Electronic Signature (QCES)**](/glossary/terms/qualified-certificate-for-electronic-signature-qc/)
 - [Qualified Trust Service Provider (QTSP)](/glossary/terms/qualified-trust-service-provider-qtsp/)
 
 ---

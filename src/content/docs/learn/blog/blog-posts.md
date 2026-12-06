@@ -6,7 +6,7 @@ draft: false
 
 # Blog Posts
 
-[Blog Posts](Blog%20Posts%20cebcac96bdac48ccba83bc506dc62a33_all.csv)
+[Blog Posts](#db/learn/blog/blog-posts)
 
 filters: 
 Status

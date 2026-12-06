@@ -6,7 +6,7 @@ draft: false
 
 # Legal Sources
 
-[Primary Sources](Legal%20Sources/Primary%20Sources%202be95908fd76807c8087d1fd2ae2a290_all.csv)
+[Primary Sources](#db/learn/legal-sources/primary-sources)
 
 ---
 

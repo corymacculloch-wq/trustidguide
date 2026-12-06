@@ -1,5 +1,6 @@
 ---
 title: "Relying Party"
+description: "Relying Party is, in the context of eIDAS 2.0, a person or entity that relies upon electronic identification, electronic signatures, or other electronic identification means or trust services; more broadly, in federated identity systems it is an application or service that depends on an external identity provider to authenticate users and obtain identity claims."
 section: "Glossary"
 draft: true
 ---

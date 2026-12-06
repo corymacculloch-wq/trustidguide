@@ -1,5 +1,6 @@
 ---
 title: "Qualified Certificate for Electronic Signature (QCES)"
+description: "Qualified Certificate for Electronic Signature (QCES) is, in the context of eIDAS 2.0, a legally regulated electronic certificate issued by a Qualified Trust Service Provider that uniquely links signature validation data to a natural person and enables the creation of a Qualified Electronic Signature (QES) with the same legal effect as a handwritten signature under EU law."
 section: "Glossary"
 draft: true
 ---
@@ -10,7 +11,7 @@ Short Definition: Qualified Certificate for Electronic Signature (QCES) is, in t
 Audience Level: Intermediate
 Category: What Flows:  Credentials Evidence and Trust Services
 Tags: Signature, eIDAS 2.0
-Primary Source(s): eiDAS 2.0 (../../Learn/Legal%20Sources/Primary%20Sources/eiDAS%202%200%202c395908fd76804fb5dfcc21e746991c.md)
+Primary Source(s): [eiDAS 2.0](/learn/legal-sources/primary-sources/eidas-2-0/)
 Status: Draft
 Jurisdiction: EU
 Last Reviewed: December 20, 2025

@@ -1,5 +1,6 @@
 ---
 title: "Identity"
+description: "Identity is the collection of attributes, identifiers, and evidence that describe or distinguish a person, organization, or device in a given context."
 section: "Glossary"
 draft: false
 ---

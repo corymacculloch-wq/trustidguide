@@ -1,5 +1,6 @@
 ---
 title: "Conformity Assessment Body"
+description: "Conformity Assessment Body is, in the context of eIDAS 2.0, an accredited, independent entity competent to assess and certify whether qualified trust service providers, qualified trust services, European Digital Identity Wallets, or electronic identification means comply with applicable EU legal and technical requirements."
 section: "Glossary"
 draft: false
 ---
@@ -10,7 +11,7 @@ Short Definition: Conformity Assessment Body is, in the context of eIDAS 2.0, an
 Audience Level: Expert
 Category: Actors
 Tags: Stakeholder, eIDAS 2.0
-Primary Source(s): Regulation (EC) No 765/2008 (../../Learn/Legal%20Sources/Primary%20Sources/Regulation%20(EC)%20No%20765%202008%202d295908fd76809b9ce2d0d808c0435f.md)
+Primary Source(s): [Regulation (EC) No 765/2008](/learn/legal-sources/primary-sources/regulation-ec-no-765-2008/)
 Status: Reviewed
 Jurisdiction: EU
 Last Reviewed: December 28, 2025

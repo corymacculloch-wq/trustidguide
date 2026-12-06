@@ -1,5 +1,6 @@
 ---
 title: "Attribute"
+description: "Attribute is a piece of information or characteristic describing a subject (person, organization, or device), such as a name, date of birth, role, or credential-based claim."
 section: "Glossary"
 draft: true
 ---

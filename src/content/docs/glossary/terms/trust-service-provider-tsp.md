@@ -1,5 +1,6 @@
 ---
 title: "Trust Service Provider (TSP)"
+description: "Trust Service Provider (TSP) is, in the context of eIDAS 2.0, an entity that provides one or more trust services—such as electronic signatures, seals, timestamps, or certificates—designed to ensure trust, integrity, and authenticity in electronic transactions under EU law."
 section: "Glossary"
 draft: true
 ---
@@ -10,7 +11,7 @@ Short Definition: Trust Service Provider (TSP) is, in the context of eIDAS 2.0, 
 Audience Level: Beginner → Intermediate
 Category: Actors
 Tags: Cross-Border, Trust Services, eIDAS 2.0
-Primary Source(s): eiDAS 2.0 (../../Learn/Legal%20Sources/Primary%20Sources/eiDAS%202%200%202c395908fd76804fb5dfcc21e746991c.md)
+Primary Source(s): [eiDAS 2.0](/learn/legal-sources/primary-sources/eidas-2-0/)
 Status: Draft
 Jurisdiction: EU
 Last Reviewed: December 20, 2025

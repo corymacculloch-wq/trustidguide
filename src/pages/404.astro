@@ -1,0 +1,36 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import notionRedirects from '../data/notion-redirects.json';
+---
+<script is:inline define:vars={{ notionRedirects }}>
+  // Old Notion addresses end in the page id (32 hex digits, sometimes dashed):
+  // send those visitors straight to the page's new address.
+  const last = decodeURIComponent(location.pathname).replace(/\/+$/, '').split('/').pop() || '';
+  const id = (last.replace(/-/g, '').match(/[0-9a-f]{32}$/i) || [])[0];
+  const target = id && notionRedirects[id.toLowerCase()];
+  if (target) location.replace(target + location.hash);
+</script>
+<BaseLayout title="Page not found" description="The page you were looking for could not be found.">
+  <section class="not-found">
+    <p class="code">404</p>
+    <h1>Page not found</h1>
+    <p>
+      This page may have moved when TrustIDguide left Notion, or the link may be out of date.
+      Try one of these instead:
+    </p>
+    <ul>
+      <li><a href="/learn/start-here/">Start Here</a>: new to digital identity and trust services</li>
+      <li><a href="/glossary/">Glossary</a>: every term, A–Z</li>
+      <li><a href="/laws/">Laws</a>: eIDAS 2.0 and the primary legal sources</li>
+      <li><a href="/learn/reference-standards/">Reference Standards</a>: ETSI, ISO and W3C specifications</li>
+      <li><a href="/learn/">Learn</a>: explainers, blog and additional content</li>
+    </ul>
+    <p>Still stuck? <a href="/contact-us/">Contact us</a> and tell us which link sent you here.</p>
+  </section>
+</BaseLayout>
+
+<style>
+  .not-found { padding: 1rem 0 2rem; }
+  .code { font-size: 3rem; font-weight: 700; color: var(--accent); margin: 0; line-height: 1; }
+  .not-found h1 { margin-top: 0.25rem; }
+</style>

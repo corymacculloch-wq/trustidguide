@@ -1,5 +1,6 @@
 ---
 title: "Verifiable Credential"
+description: "A Verifiable Credential is a tamper-evident digital credential that contains claims about a subject, can be cryptographically proven to come from an issuer, and can be selectively disclosed by the holder."
 section: "Glossary"
 draft: true
 ---
@@ -10,7 +11,7 @@ Short Definition: A Verifiable Credential is a tamper-evident digital credential
 Audience Level: Intermediate
 Category: What Flows:  Credentials Evidence and Trust Services
 Tags: Claims, Credential, Digital Identity, Foundational Concepts, Verifiable Credential
-Primary Source(s): W3C Verifiable Credentials Data Model v2.0 (../../Learn/Legal%20Sources/Primary%20Sources/W3C%20Verifiable%20Credentials%20Data%20Model%20v2%200%20f83fb764646945779e6631083c3cf854.md)
+Primary Source(s): [W3C Verifiable Credentials Data Model v2.0](/learn/legal-sources/primary-sources/w3c-verifiable-credentials-data-model-v2-0/)
 Status: Draft
 Jurisdiction: Global
 Slug: glossary-verifiable-credential

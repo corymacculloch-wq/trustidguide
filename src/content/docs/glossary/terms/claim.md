@@ -1,5 +1,6 @@
 ---
 title: "Claim"
+description: "Claim is an assertion about a subject, typically expressing an attribute or fact, which may or may not be verified."
 section: "Glossary"
 draft: true
 ---

@@ -1,5 +1,6 @@
 ---
 title: "Advanced Electronic Signature (AES or AdES)"
+description: "Advanced Electronic Signature (AES or AdES) is a legally defined electronic signature under eIDAS 2.0 that meets high assurance requirements, including being uniquely linked to the signer, under the signer’s sole control, and capable of detecting any tampering with the signed data."
 section: "Glossary"
 draft: true
 ---
@@ -10,7 +11,7 @@ Short Definition: Advanced Electronic Signature (AES or AdES) is a legally defin
 Audience Level: Intermediate
 Category: What Flows:  Credentials Evidence and Trust Services
 Tags: High Assurance, Signature, eIDAS 2.0
-Primary Source(s): eiDAS 2.0 (../../Learn/Legal%20Sources/Primary%20Sources/eiDAS%202%200%202c395908fd76804fb5dfcc21e746991c.md)
+Primary Source(s): [eiDAS 2.0](/learn/legal-sources/primary-sources/eidas-2-0/)
 Status: Draft
 Jurisdiction: EU
 Last Reviewed: December 11, 2025

@@ -1,16 +1,17 @@
 ---
 title: "Trust Services"
+description: "Trust Services are legally defined services under eiDAS 2.0 that include the creation and validation of electronic signatures, seals, timestamps, certificates, and related identity assurance functions."
 section: "Glossary"
 draft: true
 ---
 
 # Trust Services
 
-Short Definition: Trust Services are legally defined services under eiDAS 2.0 (../../Learn/Legal%20Sources/Primary%20Sources/eiDAS%202%200%202c395908fd76804fb5dfcc21e746991c.md) that include the creation and validation of electronic signatures, seals, timestamps, certificates, and related identity assurance functions.
+Short Definition: Trust Services are legally defined services under [eiDAS 2.0](/learn/legal-sources/primary-sources/eidas-2-0/) that include the creation and validation of electronic signatures, seals, timestamps, certificates, and related identity assurance functions.
 Audience Level: Intermediate
 Category: What Flows:  Credentials Evidence and Trust Services
 Tags: Trust Services, eIDAS 2.0
-Primary Source(s): eiDAS 2.0 (../../Learn/Legal%20Sources/Primary%20Sources/eiDAS%202%200%202c395908fd76804fb5dfcc21e746991c.md)
+Primary Source(s): [eiDAS 2.0](/learn/legal-sources/primary-sources/eidas-2-0/)
 Status: Draft
 Jurisdiction: EU
 Last Reviewed: December 7, 2025

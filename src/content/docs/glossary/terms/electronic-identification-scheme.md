@@ -1,5 +1,6 @@
 ---
 title: "Electronic Identification Scheme"
+description: "Electronic Identification Scheme is, under eIDAS 2.0, a system for electronic identification in which electronic identification means (including wallets) are issued to natural or legal persons or natural persons representing other natural or legal persons."
 section: "Glossary"
 draft: true
 ---
@@ -10,7 +11,7 @@ Short Definition: Electronic Identification Scheme is, under eIDAS 2.0, a system
 Audience Level: Intermediate
 Category: Governance and Frameworks
 Tags: Digital Identity, Foundational Concepts, Legal Identity, eIDAS 2.0
-Primary Source(s): eiDAS 2.0 (../../Learn/Legal%20Sources/Primary%20Sources/eiDAS%202%200%202c395908fd76804fb5dfcc21e746991c.md)
+Primary Source(s): [eiDAS 2.0](/learn/legal-sources/primary-sources/eidas-2-0/)
 Status: Draft
 Jurisdiction: EU
 Last Reviewed: December 19, 2025

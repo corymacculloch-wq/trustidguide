@@ -1,5 +1,6 @@
 ---
 title: "Certificate for Website Authentication"
+description: "Certificate for Website Authentication is, in the context of eIDAS 2.0, an electronic attestation that makes it possible to authenticate a website and links the website to the natural or legal person to whom the certificate is issued."
 section: "Glossary"
 draft: false
 ---
@@ -10,7 +11,7 @@ Short Definition: Certificate for Website Authentication is, in the context of e
 Audience Level: Intermediate
 Category: What Flows:  Credentials Evidence and Trust Services
 Tags: Credential, Trust Services, eIDAS 2.0
-Primary Source(s): eiDAS 2.0 (../../Learn/Legal%20Sources/Primary%20Sources/eiDAS%202%200%202c395908fd76804fb5dfcc21e746991c.md)
+Primary Source(s): [eiDAS 2.0](/learn/legal-sources/primary-sources/eidas-2-0/)
 Status: Reviewed
 Jurisdiction: EU
 Last Reviewed: December 28, 2025
