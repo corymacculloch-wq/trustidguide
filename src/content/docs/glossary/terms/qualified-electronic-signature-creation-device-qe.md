@@ -1,5 +1,6 @@
 ---
 title: "Qualified Electronic Signature Creation Device (QESCD)"
+description: "Qualified Electronic Signature Creation Device (QESCD) is, in the context of eIDAS 2.0, an electronic signature creation device that meets the security and control requirements laid down in Annex II of eIDAS, ensuring that signature creation data remain under the sole control of the signatory."
 section: "Glossary"
 draft: true
 ---
@@ -10,7 +11,7 @@ Short Definition: Qualified Electronic Signature Creation Device (QESCD) is, in 
 Audience Level: Intermediate
 Category: What Flows:  Credentials Evidence and Trust Services
 Tags: Wallet Security, eIDAS 2.0
-Primary Source(s): eiDAS 2.0 (../../Learn/Legal%20Sources/Primary%20Sources/eiDAS%202%200%202c395908fd76804fb5dfcc21e746991c.md)
+Primary Source(s): [eiDAS 2.0](/learn/legal-sources/primary-sources/eidas-2-0/)
 Status: Draft
 Jurisdiction: EU
 Last Reviewed: December 26, 2025
@@ -20,7 +21,7 @@ Acronym: QESCD
 
 # 📘 Quick Overview
 
-In the context of [eiDAS 2.0](/learn/legal-sources/primary-sources/eidas-2-0/), a [Qualified Electronic Signature Creation Device (QESCD)](Qualified%20Electronic%20Signature%20Creation%20Device%20(QE%202d595908fd7680fb99adc728468e7712.md) is an electronic signature creation device that meets the security and control requirements laid down in [Annex II](/learn/legal-sources/primary-sources/eidas-2-0/) of eIDAS, ensuring that signature creation data remain under the sole control of the signatory.
+In the context of [eiDAS 2.0](/learn/legal-sources/primary-sources/eidas-2-0/), a [Qualified Electronic Signature Creation Device (QESCD)](/glossary/terms/qualified-electronic-signature-creation-device-qe/) is an electronic signature creation device that meets the security and control requirements laid down in [Annex II](/learn/legal-sources/primary-sources/eidas-2-0/) of eIDAS, ensuring that signature creation data remain under the sole control of the signatory.
 
 ---
 
@@ -29,7 +30,7 @@ In the context of [eiDAS 2.0](/learn/legal-sources/primary-sources/eidas-2-0/), 
 - **Electronic Signature Creation Device (ESCD)** — The general category of devices used to create electronic signatures.
 - [Electronic Signature Creation Data (ESCD)](/glossary/terms/electronic-signature-creation-data-escd/) - The private cryptographic data used within a QESCD.
 - [Qualified Electronic Signature (QES)](/glossary/terms/qualified-electronic-signature-qes/) - The signature type that legally requires use of a QESCD.
-- [**Qualified Certificate for Electronic Signature (QCES)**](Qualified%20Certificate%20for%20Electronic%20Signature%20(QC%202cf95908fd768036af48c8b587ca856b.md) - The certificate used together with a QESCD to create a QES.
+- [**Qualified Certificate for Electronic Signature (QCES)**](/glossary/terms/qualified-certificate-for-electronic-signature-qc/) - The certificate used together with a QESCD to create a QES.
 - [Qualified Trust Service Provider (QTSP)](/glossary/terms/qualified-trust-service-provider-qtsp/) - May manage or operate QESCDs, including remote QESCDs.
 
 ## ❌ Common Misunderstandings
@@ -112,7 +113,7 @@ A QESCD is like a **tamper-proof signing room** - only you can enter, only you c
 
 # 🟦 Layer 1 - Meaning & Explanation
 
-In the context of [eiDAS 2.0](/learn/legal-sources/primary-sources/eidas-2-0/), a [Qualified Electronic Signature Creation Device (QESCD)](Qualified%20Electronic%20Signature%20Creation%20Device%20(QE%202d595908fd7680fb99adc728468e7712.md) is an electronic signature creation device that meets the security and control requirements laid down in [Annex II](/learn/legal-sources/primary-sources/eidas-2-0/) of eIDAS, ensuring that signature creation data remain under the sole control of the signatory.
+In the context of [eiDAS 2.0](/learn/legal-sources/primary-sources/eidas-2-0/), a [Qualified Electronic Signature Creation Device (QESCD)](/glossary/terms/qualified-electronic-signature-creation-device-qe/) is an electronic signature creation device that meets the security and control requirements laid down in [Annex II](/learn/legal-sources/primary-sources/eidas-2-0/) of eIDAS, ensuring that signature creation data remain under the sole control of the signatory.
 
 ## 🧠 Memory Hook
 
@@ -288,7 +289,7 @@ A lawyer uses a EUDI Wallet integrated with a remote QESCD operated by a QTSP. W
 ---
 
 - [Qualified Electronic Signature (QES)](/glossary/terms/qualified-electronic-signature-qes/) - Legal effects and relationship to QESCDs.
-- [**Qualified Certificate for Electronic Signature (QCES)**](Qualified%20Certificate%20for%20Electronic%20Signature%20(QC%202cf95908fd768036af48c8b587ca856b.md) - Certificates required for QES.
+- [**Qualified Certificate for Electronic Signature (QCES)**](/glossary/terms/qualified-certificate-for-electronic-signature-qc/) - Certificates required for QES.
 - [Qualified Trust Service Provider (QTSP)](/glossary/terms/qualified-trust-service-provider-qtsp/) - Providers that may operate QESCDs.
 - [Reference Standards](/learn/reference-standards/) - Underlying technical and evaluation standards for QESCDs.
 

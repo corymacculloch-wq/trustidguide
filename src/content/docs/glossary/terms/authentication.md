@@ -1,5 +1,6 @@
 ---
 title: "Authentication"
+description: "Authentication is the process of proving that a subject is the same person or entity who was previously identified, or of proving the integrity or origin of data in electronic form."
 section: "Glossary"
 draft: true
 ---

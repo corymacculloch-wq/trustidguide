@@ -1,5 +1,6 @@
 ---
 title: "Qualified Electronic Signature (QES)"
+description: "Qualified Electronic Signature (QES) is a legally defined electronic signature under eIDAS 2.0 that meets the highest assurance requirements and is legally equivalent to a handwritten signature across the EU."
 section: "Glossary"
 draft: true
 ---
@@ -10,7 +11,7 @@ Short Definition: Qualified Electronic Signature (QES) is a legally defined elec
 Audience Level: Intermediate
 Category: What Flows:  Credentials Evidence and Trust Services
 Tags: Signature, Trust Services, eIDAS 2.0
-Primary Source(s): eiDAS 2.0 (../../Learn/Legal%20Sources/Primary%20Sources/eiDAS%202%200%202c395908fd76804fb5dfcc21e746991c.md)
+Primary Source(s): [eiDAS 2.0](/learn/legal-sources/primary-sources/eidas-2-0/)
 Status: Draft
 Jurisdiction: EU
 Last Reviewed: December 7, 2025
@@ -261,7 +262,7 @@ QTSP (Issuer) ──issues──► Qualified Certificate ──used by──►
 - [Electronic Signature](/glossary/terms/electronic-signature/) - Baseline category of electronic signatures that QES builds on.
 - [Advanced Electronic Signature (AES or AdES)](/glossary/terms/advanced-electronic-signature-aes-or-ades/) - Intermediate assurance level and legal foundation for QES.
 - [Qualified Trust Service Provider (QTSP)](/glossary/terms/qualified-trust-service-provider-qtsp/) - Regulated provider that issues qualified certificates and operates QES services.
-- [Qualified Electronic Signature Creation Device (QESCD)](Qualified%20Electronic%20Signature%20Creation%20Device%20(QE%202d595908fd7680fb99adc728468e7712.md) - Devices and services that create QES in a certified way.
+- [Qualified Electronic Signature Creation Device (QESCD)](/glossary/terms/qualified-electronic-signature-creation-device-qe/) - Devices and services that create QES in a certified way.
 - [Reference Standards](/learn/reference-standards/) - Further reading on ETSI standards and profiles that underpin QES formats and validation.
 
 ---

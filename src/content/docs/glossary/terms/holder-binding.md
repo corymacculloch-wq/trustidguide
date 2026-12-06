@@ -1,12 +1,13 @@
 ---
 title: "Holder Binding"
+description: "Holder Binding is a combination of legal, identity-proofing, and cryptographic mechanisms that ensures a digital Credential is bound to a specific subject and can only be used by that subject through their wallet and associated cryptographic keys."
 section: "Glossary"
 draft: true
 ---
 
 # Holder Binding
 
-Short Definition: Holder Binding is a combination of legal, identity-proofing, and cryptographic mechanisms that ensures a digital Credential (Credential%202bf95908fd7680f4916ddf0e9e41d8a3.md) is bound to a specific subject and can only be used by that subject through their wallet and associated cryptographic keys.
+Short Definition: Holder Binding is a combination of legal, identity-proofing, and cryptographic mechanisms that ensures a digital [Credential](/glossary/terms/credential/) is bound to a specific subject and can only be used by that subject through their wallet and associated cryptographic keys.
 Audience Level: Intermediate
 Category: What Flows:  Credentials Evidence and Trust Services
 Tags: Cryptography, Verifiable Credential, Wallet Security

@@ -1,5 +1,6 @@
 ---
 title: "Electronic Identification Means (eID Means)"
+description: "Electronic Identification Means (eID Means) is, under eIDAS 2.0, a material and/or immaterial unit containing personal identification data and used for authentication in electronic identification systems."
 section: "Glossary"
 draft: true
 ---
@@ -10,7 +11,7 @@ Short Definition: Electronic Identification Means (eID Means) is, under eIDAS 2.
 Audience Level: Intermediate
 Category: What Flows:  Credentials Evidence and Trust Services
 Tags: Wallet, eIDAS 2.0
-Primary Source(s): eiDAS 2.0 (../../Learn/Legal%20Sources/Primary%20Sources/eiDAS%202%200%202c395908fd76804fb5dfcc21e746991c.md)
+Primary Source(s): [eiDAS 2.0](/learn/legal-sources/primary-sources/eidas-2-0/)
 Status: Draft
 Jurisdiction: EU
 Last Reviewed: December 11, 2025

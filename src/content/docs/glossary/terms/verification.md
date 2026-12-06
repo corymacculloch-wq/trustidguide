@@ -1,5 +1,6 @@
 ---
 title: "Verification"
+description: "Verification is the evaluation of whether a verifiable credential or verifiable presentation is an authentic and current statement of the issuer or presenter, including conformance, securing mechanism, and status checks, without assessing the truth of the underlying claims."
 section: "Glossary"
 draft: true
 ---

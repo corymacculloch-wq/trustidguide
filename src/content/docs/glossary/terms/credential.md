@@ -1,5 +1,6 @@
 ---
 title: "Credential"
+description: "Credential is evidence containing claims that asserts specific attributes, qualifications, or rights about a subject."
 section: "Glossary"
 draft: false
 ---
@@ -253,7 +254,7 @@ Advanced example - Alice holds a PID credential and several attribute credential
 
 - [Claim](/glossary/terms/claim/) - how individual statements sit inside a credential.
 - [Attestation](/glossary/terms/attestation/) - how trusted parties confirm that a claim is true.
-- [Qualified Electronic Attestation of Attributes (QEAA)](Qualified%20Electronic%20Attestation%20of%20Attributes%20(QE%202d295908fd7680a4a4cdfaee8859b708.md) - regulated high assurance credential type under eIDAS 2.0.
+- [Qualified Electronic Attestation of Attributes (QEAA)](/glossary/terms/qualified-electronic-attestation-of-attributes-qe/) - regulated high assurance credential type under eIDAS 2.0.
 - [Wallet](/glossary/terms/wallet/) - how credentials are stored, managed, and presented.
 - [Reference Standards](/learn/reference-standards/) - background on technical specifications for credentials.
 

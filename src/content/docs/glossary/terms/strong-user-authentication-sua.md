@@ -1,5 +1,6 @@
 ---
 title: "Strong User Authentication (SUA)"
+description: "Strong User Authentication (SUA) is, in the context of eIDAS 2.0, a strong and confidential form of authentication that relies on two or more independent authentication factors."
 section: "Glossary"
 draft: false
 ---
@@ -10,7 +11,7 @@ Short Definition: Strong User Authentication (SUA) is, in the context of eIDAS 2
 Audience Level: Intermediate
 Category: What Flows:  Credentials Evidence and Trust Services
 Tags: Access Control, Authentication
-Primary Source(s): eiDAS 2.0 (../../Learn/Legal%20Sources/Primary%20Sources/eiDAS%202%200%202c395908fd76804fb5dfcc21e746991c.md)
+Primary Source(s): [eiDAS 2.0](/learn/legal-sources/primary-sources/eidas-2-0/)
 Status: Reviewed
 Jurisdiction: EU
 Last Reviewed: December 21, 2025

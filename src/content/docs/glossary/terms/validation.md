@@ -1,5 +1,6 @@
 ---
 title: "Validation"
+description: "Validation is, in the context of eIDAS 2.0, the process of verifying and confirming that an electronic signature, certificate, or attestation meets the requirements of the Regulation and can be relied upon for its intended legal effect."
 section: "Glossary"
 draft: true
 ---
@@ -10,7 +11,7 @@ Short Definition: Validation is, in the context of eIDAS 2.0, the process of ver
 Audience Level: Intermediate
 Category: What Flows:  Credentials Evidence and Trust Services
 Tags: Authentication, High Assurance, Validation, Verification, Verifier, eIDAS 2.0
-Primary Source(s): eiDAS 2.0 (../../Learn/Legal%20Sources/Primary%20Sources/eiDAS%202%200%202c395908fd76804fb5dfcc21e746991c.md)
+Primary Source(s): [eiDAS 2.0](/learn/legal-sources/primary-sources/eidas-2-0/)
 Status: Draft
 Jurisdiction: EU
 Last Reviewed: December 21, 2025

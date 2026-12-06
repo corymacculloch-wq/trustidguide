@@ -1,5 +1,6 @@
 ---
 title: "Qualified Trust Service Provider (QTSP)"
+description: "Qualified Trust Service Provider (QTSP) is a supervised and certified provider under eIDAS 2.0 that is legally authorized to deliver qualified trust services such as qualified electronic signatures, seals, timestamps, and certificates."
 section: "Glossary"
 draft: true
 ---
@@ -10,7 +11,7 @@ Short Definition: Qualified Trust Service Provider (QTSP) is a supervised and ce
 Audience Level: Intermediate
 Category: Actors
 Tags: Trust Services, eIDAS 2.0
-Primary Source(s): eiDAS 2.0 (../../Learn/Legal%20Sources/Primary%20Sources/eiDAS%202%200%202c395908fd76804fb5dfcc21e746991c.md)
+Primary Source(s): [eiDAS 2.0](/learn/legal-sources/primary-sources/eidas-2-0/)
 Status: Draft
 Jurisdiction: EU
 Last Reviewed: December 8, 2025

@@ -7,7 +7,7 @@ draft: false
 # W3C Verifiable Credentials Data Model v2.0
 
 Document Type: Specification
-Glossary Terms: Verifiable Credential (../../../Glossary/Terms/Verifiable%20Credential%20a60fd19129124414916a1eaf21c9ea48.md), Verifiable Presentation (../../../Glossary/Terms/Verifiable%20Presentation%207ebf18d0d460443ab7f936b074d8f4f9.md)
+Glossary Terms: [Verifiable Credential](/glossary/terms/verifiable-credential/), [Verifiable Presentation](/glossary/terms/verifiable-presentation/)
 Issuing Body: W3C
 Official URL: https://www.w3.org/TR/vc-data-model-2.0/
 Reference Code: W3C Recommendation – Verifiable Credentials Data Model v2.0 (15 May 2025)

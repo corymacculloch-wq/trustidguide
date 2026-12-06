@@ -1,16 +1,17 @@
 ---
 title: "PID Alias"
+description: "PID Alias is a privacy-preserving, context-specific identifier derived from a person’s Person Identification Data (PID) and used for electronic identification without revealing Person Identification Data (PID) directly."
 section: "Glossary"
 draft: true
 ---
 
 # PID Alias
 
-Short Definition: PID Alias is a privacy-preserving, context-specific identifier derived from a person’s Person Identification Data (PID) (Person%20Identification%20Data%20(PID)%202c095908fd7680939871f3cf7a8b91cb.md) and used for electronic identification without revealing Person Identification Data (PID) (Person%20Identification%20Data%20(PID)%202c095908fd7680939871f3cf7a8b91cb.md) directly.
+Short Definition: PID Alias is a privacy-preserving, context-specific identifier derived from a person’s [Person Identification Data (PID)](/glossary/terms/person-identification-data-pid/) and used for electronic identification without revealing [Person Identification Data (PID)](/glossary/terms/person-identification-data-pid/) directly.
 Audience Level: Intermediate → Expert
 Category: What Flows:  Credentials Evidence and Trust Services
 Tags: PID, PID Credential, Person Identification Data, eIDAS 2.0
-Primary Source(s): eiDAS 2.0 (../../Learn/Legal%20Sources/Primary%20Sources/eiDAS%202%200%202c395908fd76804fb5dfcc21e746991c.md)
+Primary Source(s): [eiDAS 2.0](/learn/legal-sources/primary-sources/eidas-2-0/)
 Status: Draft
 Jurisdiction: EU
 Last Reviewed: December 5, 2025

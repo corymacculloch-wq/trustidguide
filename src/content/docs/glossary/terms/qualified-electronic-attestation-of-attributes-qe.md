@@ -1,5 +1,6 @@
 ---
 title: "Qualified Electronic Attestation of Attributes (QEAA)"
+description: "Qualified Electronic Attestation of Attributes (QEAA) is, in the context of eIDAS 2.0, an electronic attestation of attributes issued by a Qualified Trust Service Provider that meets regulatory requirements and enables attributes to be authenticated with enhanced legal trust and cross-border recognition."
 section: "Glossary"
 draft: true
 ---
@@ -10,7 +11,7 @@ Short Definition: Qualified Electronic Attestation of Attributes (QEAA) is, in t
 Audience Level: Intermediate
 Category: What Flows:  Credentials Evidence and Trust Services
 Tags: Attributes, Authentication, High Assurance, eIDAS 2.0
-Primary Source(s): eiDAS 2.0 (../../Learn/Legal%20Sources/Primary%20Sources/eiDAS%202%200%202c395908fd76804fb5dfcc21e746991c.md)
+Primary Source(s): [eiDAS 2.0](/learn/legal-sources/primary-sources/eidas-2-0/)
 Status: Draft
 Jurisdiction: EU
 Last Reviewed: December 22, 2025
@@ -20,7 +21,7 @@ Acronym: QEAA
 
 # 📘 Quick Overview
 
-Under eIDAS 2.0, a [Qualified Electronic Attestation of Attributes (QEAA)](Qualified%20Electronic%20Attestation%20of%20Attributes%20(QE%202d295908fd7680a4a4cdfaee8859b708.md) is an [Electronic Attestation of Attributes (EAA)](/glossary/terms/electronic-attestation-of-attributes-eaa/) issued by a [Qualified Trust Service Provider (QTSP)](/glossary/terms/qualified-trust-service-provider-qtsp/) that meets Annex V requirements and allows specific facts about a person or organisation to be authenticated across the EU with enhanced legal trust and cross-border recognition.
+Under eIDAS 2.0, a [Qualified Electronic Attestation of Attributes (QEAA)](/glossary/terms/qualified-electronic-attestation-of-attributes-qe/) is an [Electronic Attestation of Attributes (EAA)](/glossary/terms/electronic-attestation-of-attributes-eaa/) issued by a [Qualified Trust Service Provider (QTSP)](/glossary/terms/qualified-trust-service-provider-qtsp/) that meets Annex V requirements and allows specific facts about a person or organisation to be authenticated across the EU with enhanced legal trust and cross-border recognition.
 
 ---
 
@@ -162,7 +163,7 @@ QEAAs are explicitly defined and structured in eIDAS 2.0 as part of the broader 
 
 - Definition
     
-    [Qualified Electronic Attestation of Attributes (QEAA)](Qualified%20Electronic%20Attestation%20of%20Attributes%20(QE%202d295908fd7680a4a4cdfaee8859b708.md) identifies the highest level of legal assurance for attribute based authentication within the EU digital trust framework.
+    [Qualified Electronic Attestation of Attributes (QEAA)](/glossary/terms/qualified-electronic-attestation-of-attributes-qe/) identifies the highest level of legal assurance for attribute based authentication within the EU digital trust framework.
     
     Doctrinally the concept of a qualified electronic attestation of attributes extends the core eIDAS logic previously applied to signatures seals and certificates into the realm of attribute based authentication. It enables high assurance selective disclosure of verified attributes while preserving legal certainty interoperability and user control across the EU internal market.
     

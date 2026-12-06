@@ -1,5 +1,6 @@
 ---
 title: "Holder"
+description: "Holder is the person or entity who receives a credential, stores it in a digital wallet, and controls when, how, and to whom it is presented."
 section: "Glossary"
 draft: true
 ---
@@ -210,7 +211,7 @@ A citizen receives a PID credential and related QEAAs in an EUDI compliant walle
 - [Issuer](/glossary/terms/issuer/) - the party that creates credentials for holders to store and use.
 - [Verifier](/glossary/terms/verifier/) - the role that checks presentations received from holders.
 - [Attestation](/glossary/terms/attestation/) - how attestations become objects that holders store and present.
-- [Qualified Electronic Attestation of Attributes (QEAA)](Qualified%20Electronic%20Attestation%20of%20Attributes%20(QE%202d295908fd7680a4a4cdfaee8859b708.md) - a high assurance example of attributes a holder may manage.
+- [Qualified Electronic Attestation of Attributes (QEAA)](/glossary/terms/qualified-electronic-attestation-of-attributes-qe/) - a high assurance example of attributes a holder may manage.
 
 ---
 

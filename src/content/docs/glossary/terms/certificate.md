@@ -1,5 +1,6 @@
 ---
 title: "Certificate"
+description: "Certificate is an electronic attestation that binds specific data—most commonly cryptographic keys and identity information—to an identified subject, enabling trust, verification, and reliance in digital systems."
 section: "Glossary"
 draft: true
 ---
@@ -25,7 +26,7 @@ A [Certificate](/glossary/terms/certificate/) is an electronic [Attestation](/gl
 
 - [Electronic Signature Certificate](/glossary/terms/electronic-signature-certificate/) - A certificate specifically used to support electronic signatures, typically binding a public key to a natural person for signing.
 - [Certificate for Website Authentication ](/glossary/terms/certificate-for-website-authentication/) - A certificate used to authenticate websites and establish secure connections, rather than to represent a natural person.
-- [**Qualified Certificate for Electronic Signature (QCES)**](Qualified%20Certificate%20for%20Electronic%20Signature%20(QC%202cf95908fd768036af48c8b587ca856b.md) - A type of electronic signature certificate that meets additional legal and technical requirements under eIDAS 2.0.
+- [**Qualified Certificate for Electronic Signature (QCES)**](/glossary/terms/qualified-certificate-for-electronic-signature-qc/) - A type of electronic signature certificate that meets additional legal and technical requirements under eIDAS 2.0.
 - Credential - A broader concept that includes certificates but also other data structures (such as verifiable credentials) that express claims about a subject.
 - Verifiable Credential (VC) - A credential format that expresses claims in a flexible, often JSON-LD-based structure, without requiring the X.509 public key certificate model.
 
@@ -146,7 +147,7 @@ A certificate is a structured digital document that a trusted authority signs to
 Under [eiDAS 2.0](/learn/legal-sources/primary-sources/eidas-2-0/), the term "certificate" appears in several defined contexts, rather than as a single generic definition. Important examples include:
 
 - [Electronic Signature Certificate](/glossary/terms/electronic-signature-certificate/)
-- [**Qualified Certificate for Electronic Signature (QCES)**](Qualified%20Certificate%20for%20Electronic%20Signature%20(QC%202cf95908fd768036af48c8b587ca856b.md)
+- [**Qualified Certificate for Electronic Signature (QCES)**](/glossary/terms/qualified-certificate-for-electronic-signature-qc/)
 - [Certificate for Website Authentication ](/glossary/terms/certificate-for-website-authentication/)
 
 These specific certificate types are treated as electronic attestations issued by trust service providers, with detailed requirements on content, assurance, and supervision.
@@ -244,7 +245,7 @@ In a website context, an organization obtains a certificate for website authenti
 # 🔎 Continue Learning
 
 - [Electronic Signature Certificate](/glossary/terms/electronic-signature-certificate/) - Shows how the general concept of a certificate is applied to electronic signatures for natural persons.
-- [**Qualified Certificate for Electronic Signature (QCES)**](Qualified%20Certificate%20for%20Electronic%20Signature%20(QC%202cf95908fd768036af48c8b587ca856b.md) - Explains the additional legal and technical requirements for qualified certificates.
+- [**Qualified Certificate for Electronic Signature (QCES)**](/glossary/terms/qualified-certificate-for-electronic-signature-qc/) - Explains the additional legal and technical requirements for qualified certificates.
 - [Certificate for Website Authentication ](/glossary/terms/certificate-for-website-authentication/) - Focuses on how certificates are used to secure websites and online services.
 - [Reference Standards](/learn/reference-standards/) - Provides an overview of standards that define and operationalize certificates.
 - [Glossary](/glossary/) - Serves as the hub for related terms and roles.

@@ -1,5 +1,6 @@
 ---
 title: "Electronic Attestation of Attributes (EAA)"
+description: "Electronic Attestation of Attributes (EAA) is, in the context of eIDAS 2.0, an attestation in electronic form that enables specific attributes of a person or entity—such as age, qualifications, or professional status—to be authenticated."
 section: "Glossary"
 draft: true
 ---
@@ -10,7 +11,7 @@ Short Definition: Electronic Attestation of Attributes (EAA) is, in the context 
 Audience Level: Intermediate
 Category: What Flows:  Credentials Evidence and Trust Services
 Tags: Attestation, Attributes, Claims, Trust Services, eIDAS 2.0
-Primary Source(s): eiDAS 2.0 (../../Learn/Legal%20Sources/Primary%20Sources/eiDAS%202%200%202c395908fd76804fb5dfcc21e746991c.md)
+Primary Source(s): [eiDAS 2.0](/learn/legal-sources/primary-sources/eidas-2-0/)
 Status: Draft
 Jurisdiction: EU
 Last Reviewed: December 22, 2025
@@ -30,7 +31,7 @@ Electronic attestations of attributes allow people and organisations to prove sp
 
 - [Attribute](/glossary/terms/attribute/) - A specific property or characteristic of a person or entity (for example, age, address, or licence).
 - [Electronic Identification Means (eID Means)](/glossary/terms/electronic-identification-means-eid-means/) — Used to identify a person; EAAs authenticate [Attribute](/glossary/terms/attribute/)s rather than identity as a whole.
-- [Qualified Electronic Attestation of Attributes (QEAA)](Qualified%20Electronic%20Attestation%20of%20Attributes%20(QE%202d295908fd7680a4a4cdfaee8859b708.md) - An EAA issued under enhanced regulatory requirements by a [Qualified Trust Service Provider (QTSP)](/glossary/terms/qualified-trust-service-provider-qtsp/).
+- [Qualified Electronic Attestation of Attributes (QEAA)](/glossary/terms/qualified-electronic-attestation-of-attributes-qe/) - An EAA issued under enhanced regulatory requirements by a [Qualified Trust Service Provider (QTSP)](/glossary/terms/qualified-trust-service-provider-qtsp/).
 - [Relying Party](/glossary/terms/relying-party/) — The entity that relies on an EAA to make an authorization or eligibility decision.
 
 ### 🔍 Difference in One Sentence
@@ -221,7 +222,7 @@ A professional presents a qualified attestation confirming their licensed status
 
 - [Glossary](/glossary/) - Hub for all related terms.
 - [Terms](/glossary/) - Structured view of all glossary entries.
-- [Qualified Electronic Attestation of Attributes (QEAA)](Qualified%20Electronic%20Attestation%20of%20Attributes%20(QE%202d295908fd7680a4a4cdfaee8859b708.md) - Qualified version of EAAs with enhanced legal guarantees.
+- [Qualified Electronic Attestation of Attributes (QEAA)](/glossary/terms/qualified-electronic-attestation-of-attributes-qe/) - Qualified version of EAAs with enhanced legal guarantees.
 - [European Digital Identity (EUDI) Wallet](/glossary/terms/european-digital-identity-eudi-wallet/) - Wallet environment where EAAs are issued, stored, and presented.
 
 ---

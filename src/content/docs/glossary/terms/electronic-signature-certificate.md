@@ -1,5 +1,6 @@
 ---
 title: "Electronic Signature Certificate"
+description: "Electronic Signature Certificate is, under eIDAS 2.0, a digital file representing an electronic attestation which links electronic signature validation data to a natural person and confirms at least the name or the pseudonym of that person."
 section: "Glossary"
 draft: false
 ---
@@ -10,7 +11,7 @@ Short Definition: Electronic Signature Certificate is, under eIDAS 2.0, a digita
 Audience Level: Intermediate
 Category: What Flows:  Credentials Evidence and Trust Services
 Tags: Identity Data, Identity Proofing, Trust Services, eIDAS 2.0
-Primary Source(s): eiDAS 2.0 (../../Learn/Legal%20Sources/Primary%20Sources/eiDAS%202%200%202c395908fd76804fb5dfcc21e746991c.md)
+Primary Source(s): [eiDAS 2.0](/learn/legal-sources/primary-sources/eidas-2-0/)
 Status: Reviewed
 Jurisdiction: EU
 Last Reviewed: December 15, 2025
@@ -25,7 +26,7 @@ Under [eiDAS 2.0](/learn/legal-sources/primary-sources/eidas-2-0/), an [Electron
 
 ## 🔗 Closely Related Terms
 
-- **[**Qualified Certificate for Electronic Signature (QCES)**](Qualified%20Certificate%20for%20Electronic%20Signature%20(QC%202cf95908fd768036af48c8b587ca856b.md) -** In the context of [eiDAS 2.0](/learn/legal-sources/primary-sources/eidas-2-0/), it is a subset and high assurance version of an [Electronic Signature Certificate](/glossary/terms/electronic-signature-certificate/) issued by a[Qualified Trust Service Provider (QTSP)](/glossary/terms/qualified-trust-service-provider-qtsp/)  that meets strict requirements under [eiDAS 2.0](/learn/legal-sources/primary-sources/eidas-2-0/).
+- **[**Qualified Certificate for Electronic Signature (QCES)**](/glossary/terms/qualified-certificate-for-electronic-signature-qc/) -** In the context of [eiDAS 2.0](/learn/legal-sources/primary-sources/eidas-2-0/), it is a subset and high assurance version of an [Electronic Signature Certificate](/glossary/terms/electronic-signature-certificate/) issued by a[Qualified Trust Service Provider (QTSP)](/glossary/terms/qualified-trust-service-provider-qtsp/)  that meets strict requirements under [eiDAS 2.0](/learn/legal-sources/primary-sources/eidas-2-0/).
 - **[Signature Validation Data](/glossary/terms/signature-validation-data/) -** In the context of [eiDAS 2.0](/learn/legal-sources/primary-sources/eidas-2-0/), it is data used to validate an electronic signature (i.e., a public key) and in some instances may be the technical counterpart to *signature creation data (*i.e., a private key).
 - **[Electronic Signature Creation Data (ESCD)](/glossary/terms/electronic-signature-creation-data-escd/) -** In the context of [eiDAS 2.0](/learn/legal-sources/primary-sources/eidas-2-0/), it is typically the private key held by the signer; the certificate's job is to prove who owns the corresponding private key.
 - **Electronic Seal Certificate** - A similar attestation, but used for **legal persons** (organizations) rather than natural persons.
@@ -42,7 +43,7 @@ Under [eiDAS 2.0](/learn/legal-sources/primary-sources/eidas-2-0/), an [Electron
 
 **Misunderstanding:** Any electronic signature certificate creates a signature legally equivalent to a handwritten one.
 
-**Reality:** Only a [**Qualified Certificate for Electronic Signature (QCES)**](Qualified%20Certificate%20for%20Electronic%20Signature%20(QC%202cf95908fd768036af48c8b587ca856b.md) combined with a **Qualified Signature Creation Device (QSCD)** creates a signature legally equivalent to a handwritten one.
+**Reality:** Only a [**Qualified Certificate for Electronic Signature (QCES)**](/glossary/terms/qualified-certificate-for-electronic-signature-qc/) combined with a **Qualified Signature Creation Device (QSCD)** creates a signature legally equivalent to a handwritten one.
 
 ### Misconception #3 - Identity Certificate vs. Encryption Certificate
 
@@ -111,7 +112,7 @@ A specific `.cer` or `.p12` file stored on a professional's smartcard or in a cl
 
 ## 🎨 Analogy & Contrasts
 
-Imagine you sign a document in front of a notary that needs to cross reference your signature against the signature on your driver’s license - that output is an [Electronic Signature Certificate](/glossary/terms/electronic-signature-certificate/). Now imagine that that notary is regulated, must use a particular notary stamp, and faces legal liability if lies - that output is an [**Qualified Certificate for Electronic Signature (QCES)**](Qualified%20Certificate%20for%20Electronic%20Signature%20(QC%202cf95908fd768036af48c8b587ca856b.md). 
+Imagine you sign a document in front of a notary that needs to cross reference your signature against the signature on your driver’s license - that output is an [Electronic Signature Certificate](/glossary/terms/electronic-signature-certificate/). Now imagine that that notary is regulated, must use a particular notary stamp, and faces legal liability if lies - that output is an [**Qualified Certificate for Electronic Signature (QCES)**](/glossary/terms/qualified-certificate-for-electronic-signature-qc/). 
 
 ---
 

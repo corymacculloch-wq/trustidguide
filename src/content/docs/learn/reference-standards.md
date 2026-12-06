@@ -6,7 +6,7 @@ draft: false
 
 # Reference Standards
 
-[Reference Standards](Reference%20Standards/Reference%20Standards%202c795908fd76805a969bf0e21374b1e6_all.csv)
+[Reference Standards](#db/learn/reference-standards/reference-standards)
 
 ---
 

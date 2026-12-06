@@ -1,5 +1,6 @@
 ---
 title: "Cooperation Group"
+description: "In the context of eIDAS 2.0, the Cooperation Group is an EU advisory body of Member State and Commission representatives that coordinates implementation of European Digital Identity Wallets, eID schemes, and trust services across borders."
 section: "Glossary"
 draft: true
 ---
@@ -10,7 +11,7 @@ Short Definition: In the context of eIDAS 2.0, the Cooperation Group is an EU ad
 Audience Level: Intermediate
 Category: Actors, Governance and Frameworks
 Tags: Cross-Border, Stakeholder, eIDAS 2.0
-Primary Source(s): eiDAS 2.0 (../../Learn/Legal%20Sources/Primary%20Sources/eiDAS%202%200%202c395908fd76804fb5dfcc21e746991c.md), Commission Implementing Act 2025/1568  (../../Learn/Legal%20Sources/Primary%20Sources/Commission%20Implementing%20Act%202025%201568%202e095908fd7680ce8c9fc6b4c294d685.md)
+Primary Source(s): [eiDAS 2.0](/learn/legal-sources/primary-sources/eidas-2-0/), [Commission Implementing Act 2025/1568 ](/learn/legal-sources/primary-sources/commission-implementing-act-2025-1568/)
 Status: Draft
 Jurisdiction: EU
 Last Reviewed: January 5, 2026

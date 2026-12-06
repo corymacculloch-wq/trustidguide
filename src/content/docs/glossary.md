@@ -14,21 +14,21 @@ If you are new to digital identification and trust systems, we suggest you [Star
 
 ## How to use this glossary
 
-- Use the [Terms](Glossary/Terms%202be95908fd768028b354e1d7ddfb9ecf_all.csv) filters to narrow terms by category or regulation,
+- Use the [Terms](#db/glossary/terms) filters to narrow terms by category or regulation,
 - Search for any keyword in the top‑right search bar of the table below, or
-- [Search Alphabetically](Glossary/Terms%202be95908fd768028b354e1d7ddfb9ecf_all.csv).
+- [Search Alphabetically](#db/glossary/terms).
 
 ### **Filtered Search**
 
 ---
 
-[Terms](Glossary/Terms%202be95908fd768028b354e1d7ddfb9ecf_all.csv)
+[Terms](#db/glossary/terms)
 
 ### **Alphabetical List**
 
 ---
 
-[Untitled](Glossary/Terms%202be95908fd768028b354e1d7ddfb9ecf_all.csv)
+[Untitled](#db/glossary/terms)
 
 ---
 

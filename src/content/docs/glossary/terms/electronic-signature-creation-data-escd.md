@@ -1,5 +1,6 @@
 ---
 title: "Electronic Signature Creation Data (ESCD)"
+description: "Electronic Signature Creation Data (ESCD) is, in the context of eIDAS 2.0, unique data—typically private data or a cryptographic key—used by the signatory to create an electronic signature."
 section: "Glossary"
 draft: true
 ---
@@ -10,7 +11,7 @@ Short Definition: Electronic Signature Creation Data (ESCD) is, in the context o
 Audience Level: Intermediate → Expert
 Category: What Flows:  Credentials Evidence and Trust Services
 Tags: Access Control, Cryptography, Foundational Concepts, Signature, Wallet, Wallet Security, eIDAS 2.0
-Primary Source(s): eiDAS 2.0 (../../Learn/Legal%20Sources/Primary%20Sources/eiDAS%202%200%202c395908fd76804fb5dfcc21e746991c.md)
+Primary Source(s): [eiDAS 2.0](/learn/legal-sources/primary-sources/eidas-2-0/)
 Status: Draft
 Jurisdiction: EU
 Last Reviewed: December 19, 2025
@@ -27,7 +28,7 @@ From a trust perspective, ESCD are the **signing secret** at the heart of every 
 
 ## 🔗 Closely Related Terms
 
-- [Qualified Electronic Signature Creation Device (QESCD)](Qualified%20Electronic%20Signature%20Creation%20Device%20(QE%202d595908fd7680fb99adc728468e7712.md) - ESCD are the **data** (for example, a private key), while a QESCD is the **certified device or managed environment** that generates, stores, and uses that data in a way that meets Annex II of eIDAS.
+- [Qualified Electronic Signature Creation Device (QESCD)](/glossary/terms/qualified-electronic-signature-creation-device-qe/) - ESCD are the **data** (for example, a private key), while a QESCD is the **certified device or managed environment** that generates, stores, and uses that data in a way that meets Annex II of eIDAS.
 - [Electronic Signature](/glossary/terms/electronic-signature/) - The **resulting signature** created when ESCD are applied to data to be signed using a cryptographic algorithm.
 - [Signature Validation Data](/glossary/terms/signature-validation-data/) - The **corresponding public data** (for example, a public key) used to verify a signature that was created with ESCD; the two are mathematically linked but serve opposite roles.
 - [Electronic Signature Certificate](/glossary/terms/electronic-signature-certificate/) - An electronic attestation that links signature validation data to a natural person and confirms at least that person’s name or pseudonym; it indirectly points to ESCD by binding the public key to an identity.
@@ -111,7 +112,7 @@ For this term, the same underlying data concept appears across legal, technical,
 
 ### 🏛 Legal or regulatory role
 
-Legally, ESCD sit at the intersection of the **signatory**, who must keep the data under sole control, and entities such as **Qualified Trust Service Providers (QTSPs)** operating [Qualified Electronic Signature Creation Device (QESCD)](Qualified%20Electronic%20Signature%20Creation%20Device%20(QE%202d595908fd7680fb99adc728468e7712.md)s, which must implement and document controls that protect ESCD in line with eIDAS and related standards.
+Legally, ESCD sit at the intersection of the **signatory**, who must keep the data under sole control, and entities such as **Qualified Trust Service Providers (QTSPs)** operating [Qualified Electronic Signature Creation Device (QESCD)](/glossary/terms/qualified-electronic-signature-creation-device-qe/)s, which must implement and document controls that protect ESCD in line with eIDAS and related standards.
 
 ### 🛠 Technical or protocol role
 
@@ -332,7 +333,7 @@ The [Relying Party](/glossary/terms/relying-party/) receives the document, the s
 
 - [Qualified Electronic Signature (QES)](/glossary/terms/qualified-electronic-signature-qes/) - Shows how ESCD must be managed within a qualified device and trust service.
 - [Signature Validation Data](/glossary/terms/signature-validation-data/) - Explains the public counterpart to ESCD and how signatures are verified.
-- [Qualified Electronic Signature Creation Device (QESCD)](Qualified%20Electronic%20Signature%20Creation%20Device%20(QE%202d595908fd7680fb99adc728468e7712.md) - Describes the devices and managed services that securely generate and protect ESCD.
+- [Qualified Electronic Signature Creation Device (QESCD)](/glossary/terms/qualified-electronic-signature-creation-device-qe/) - Describes the devices and managed services that securely generate and protect ESCD.
 - [Electronic Signature](/glossary/terms/electronic-signature/) - Provides the broader legal and technical context in which ESCD are used.
 
 ---

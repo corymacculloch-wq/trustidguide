@@ -1,5 +1,6 @@
 ---
 title: "Person Identification Data (PID)"
+description: "Person Identification Data (PID) is the set of core identity attributes assigned by an official authority under eIDAS 2.0 that uniquely and legally identify a natural person."
 section: "Glossary"
 draft: true
 ---
@@ -10,7 +11,7 @@ Short Definition: Person Identification Data (PID) is the set of core identity a
 Audience Level: Intermediate → Expert
 Category: What Flows:  Credentials Evidence and Trust Services
 Tags: Attributes, High Assurance, Identifiers, Legal Identity, PID, Person Identification Data, eIDAS 2.0
-Primary Source(s): eiDAS 2.0 (../../Learn/Legal%20Sources/Primary%20Sources/eiDAS%202%200%202c395908fd76804fb5dfcc21e746991c.md)
+Primary Source(s): [eiDAS 2.0](/learn/legal-sources/primary-sources/eidas-2-0/)
 Status: Draft
 Jurisdiction: EU
 Last Reviewed: December 4, 2025

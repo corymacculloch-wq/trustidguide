@@ -1,5 +1,6 @@
 ---
 title: "Verifier"
+description: "Verifier is an organization or entity that requests, receives, and evaluates a presentation of digital credentials to determine whether they are valid, authentic, and satisfy the requirements of a transaction or service."
 section: "Glossary"
 draft: true
 ---

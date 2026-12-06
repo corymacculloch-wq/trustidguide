@@ -1,5 +1,6 @@
 ---
 title: "European Digital Identity (EUDI) Wallet"
+description: "European Digital Identity (EUDI) Wallet is a regulated digital wallet under eIDAS 2.0 that allows EU citizens and residents to securely store, manage, and present digital identity data, credentials, and attestations for both public and private services."
 section: "Glossary"
 draft: true
 ---
@@ -10,7 +11,7 @@ Short Definition: European Digital Identity (EUDI) Wallet is a regulated digital
 Audience Level: Intermediate
 Category: Governance and Frameworks
 Tags: Attributes, Authentication, PID, Wallet, eIDAS 2.0
-Primary Source(s): eiDAS 2.0 (../../Learn/Legal%20Sources/Primary%20Sources/eiDAS%202%200%202c395908fd76804fb5dfcc21e746991c.md)
+Primary Source(s): [eiDAS 2.0](/learn/legal-sources/primary-sources/eidas-2-0/)
 Status: Draft
 Jurisdiction: EU
 Last Reviewed: December 7, 2025

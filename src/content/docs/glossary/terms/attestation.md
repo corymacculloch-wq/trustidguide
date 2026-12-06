@@ -1,5 +1,6 @@
 ---
 title: "Attestation"
+description: "Attestation is a statement—often cryptographically or legally signed—that confirms the truth or validity of one or more attributes or claims about a subject."
 section: "Glossary"
 draft: true
 ---
@@ -33,7 +34,7 @@ An attestation **verifies** a claim; a claim simply **states** it.
 - [Claim](/glossary/terms/claim/) - The assertion of a fact; an attestation is that claim endorsed or confirmed by an issuer.
 - [Attribute](/glossary/terms/attribute/) - The underlying data element about a subject; an attestation confirms that the attribute is accurate at a given time.
 - [Credential](/glossary/terms/credential/) - A structured container that holds one or more attestations or claims, along with metadata and signatures.
-- [Electronic Attestation of Attributes (EAA)](/glossary/terms/electronic-attestation-of-attributes-eaa/) and [Qualified Electronic Attestation of Attributes (QEAA)](Qualified%20Electronic%20Attestation%20of%20Attributes%20(QE%202d295908fd7680a4a4cdfaee8859b708.md) - Legally defined types of attestations under [eiDAS 2.0](/learn/legal-sources/primary-sources/eidas-2-0/) that carry specific legal effects and recognition.
+- [Electronic Attestation of Attributes (EAA)](/glossary/terms/electronic-attestation-of-attributes-eaa/) and [Qualified Electronic Attestation of Attributes (QEAA)](/glossary/terms/qualified-electronic-attestation-of-attributes-qe/) - Legally defined types of attestations under [eiDAS 2.0](/learn/legal-sources/primary-sources/eidas-2-0/) that carry specific legal effects and recognition.
 - [Certificate](/glossary/terms/certificate/) - A specific type of attestation that typically binds a public key to an identity or attributes (for example, a website certificate or a qualified certificate for electronic signature).
 
 ---
@@ -275,7 +276,7 @@ Alice uses her EUDI Wallet to present a PID-derived attestation to a cross-borde
 
 # 🔎 Continue Learning
 
-- [Qualified Electronic Attestation of Attributes (QEAA)](Qualified%20Electronic%20Attestation%20of%20Attributes%20(QE%202d295908fd7680a4a4cdfaee8859b708.md) - Explores the qualified, legally privileged form of electronic attestation of attributes under eIDAS 2.0.
+- [Qualified Electronic Attestation of Attributes (QEAA)](/glossary/terms/qualified-electronic-attestation-of-attributes-qe/) - Explores the qualified, legally privileged form of electronic attestation of attributes under eIDAS 2.0.
 - [Electronic Attestation of Attributes (EAA)](/glossary/terms/electronic-attestation-of-attributes-eaa/) - Baseline concept that shows how attestations operate as regulated credentials.
 - [Credential](/glossary/terms/credential/) - Shows how attestations and claims are packaged into reusable, verifiable documents.
 - [Attribute](/glossary/terms/attribute/) - Clarifies the distinction between raw facts and the attestations that vouch for them.

@@ -8,7 +8,7 @@ draft: false
 
 See [eiDAS 2.0](/learn/legal-sources/primary-sources/eidas-2-0/), the EU’s updated framework for **electronic identification and trust services**.
 
-[Untitled](Learn/Legal%20Sources/Primary%20Sources%202be95908fd76807c8087d1fd2ae2a290_all.csv)
+[Untitled](#db/learn/legal-sources/primary-sources)
 
 ---
 

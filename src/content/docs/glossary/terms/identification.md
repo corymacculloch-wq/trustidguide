@@ -1,5 +1,6 @@
 ---
 title: "Identification"
+description: "Identification is the process of establishing or confirming the identity of a person, organization, or device using evidence, attributes, or credentials."
 section: "Glossary"
 draft: false
 ---

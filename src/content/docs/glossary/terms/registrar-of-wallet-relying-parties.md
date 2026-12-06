@@ -1,5 +1,6 @@
 ---
 title: "Registrar of Wallet-Relying Parties"
+description: "Registrar of Wallet-Relying Parties is, in the context of eIDAS 2.0, the body responsible for establishing and maintaining the list of registered relying parties that rely on European Digital Identity Wallets."
 section: "Glossary"
 draft: true
 ---
@@ -10,7 +11,7 @@ Short Definition: Registrar of Wallet-Relying Parties is, in the context of eIDA
 Audience Level: Intermediate → Expert
 Category: Actors
 Tags: Relying Party, Stakeholder, eIDAS 2.0
-Primary Source(s): eiDAS 2.0 (../../Learn/Legal%20Sources/Primary%20Sources/eiDAS%202%200%202c395908fd76804fb5dfcc21e746991c.md)
+Primary Source(s): [eiDAS 2.0](/learn/legal-sources/primary-sources/eidas-2-0/)
 Status: Draft
 Jurisdiction: EU
 Last Reviewed: December 28, 2025

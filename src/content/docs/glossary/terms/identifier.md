@@ -1,5 +1,6 @@
 ---
 title: "Identifier"
+description: "Identifier is a data element that uniquely refers to a subject within a defined context."
 section: "Glossary"
 draft: true
 ---

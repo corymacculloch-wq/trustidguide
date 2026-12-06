@@ -1,5 +1,6 @@
 ---
 title: "Issuer of eID Means"
+description: "Issuer of eID Means is, in the context of eIDAS 2.0, the party issuing the electronic identification means used within an electronic identification scheme."
 section: "Glossary"
 draft: true
 ---
@@ -10,7 +11,7 @@ Short Definition: Issuer of eID Means is, in the context of eIDAS 2.0, the party
 Audience Level: Intermediate
 Category: Actors
 Tags: PID Issuer, eIDAS 2.0
-Primary Source(s): eiDAS 2.0 (../../Learn/Legal%20Sources/Primary%20Sources/eiDAS%202%200%202c395908fd76804fb5dfcc21e746991c.md)
+Primary Source(s): [eiDAS 2.0](/learn/legal-sources/primary-sources/eidas-2-0/)
 Status: Draft
 Jurisdiction: EU
 Last Reviewed: December 23, 2025
